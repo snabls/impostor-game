@@ -136,7 +136,7 @@ const htmlContent = `
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Impostor Smart Vote</title>
+    <title>Impostor Game</title>
     <style>
         body { font-family: 'Verdana', sans-serif; background-color: #1a1a1d; color: #fff; text-align: center; margin: 0; padding: 20px; }
         .box { background: #4e4e50; padding: 20px; border-radius: 10px; max-width: 400px; margin: 0 auto; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
@@ -167,8 +167,7 @@ const htmlContent = `
 <body>
 
     <div id="loginScreen" class="box">
-        <h1>🕵️ IMPOSTOR 2.0</h1>
-        <p>Parole simili & Votazioni</p>
+        <h1>🕵️ IMPOSTOR GAME</h1>
         <input type="text" id="username" placeholder="Il tuo nome" maxlength="12">
         <input type="text" id="roomInput" placeholder="Codice Stanza" style="text-transform:uppercase;">
         <div style="display:flex; gap:10px;">
@@ -534,3 +533,4 @@ const PORT = process.env.PORT || 3000;
 http.listen(PORT, () => {
     console.log('Server Smart attivo sulla porta ' + PORT);
 });
+
